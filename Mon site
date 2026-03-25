@@ -1,0 +1,97 @@
+<!DOCTYPE html><html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Déménagement CPLP</title>
+  <meta name="description" content="Déménagement résidentiel et commercial à Montréal. Contact rapide par téléphone.">
+  <style>
+    body {font-family: Arial, sans-serif; margin:0; padding:0; background:#0f172a; color:white;}
+    header {background:#020617; padding:20px; text-align:center;}
+    header h1 {margin:0; color:#facc15;}
+    nav a {margin:0 12px; color:white; text-decoration:none; font-weight:bold;}.hero {padding:100px 20px; text-align:center; background:url('https://images.unsplash.com/photo-1600585152220-90363fe7e115?auto=format&fit=crop&w=1400&q=80') center/cover no-repeat;}
+.hero h2 {font-size:42px; margin-bottom:10px;}
+.hero p {font-size:18px;}
+
+.btn {background:#facc15; color:black; padding:16px 26px; border:none; cursor:pointer; font-weight:bold; border-radius:10px; font-size:16px;}
+
+.section {padding:60px 20px; text-align:center;}
+
+.services {display:grid; grid-template-columns:repeat(auto-fit, minmax(250px,1fr)); gap:20px; max-width:1000px; margin:auto;}
+.card {background:#1e293b; padding:20px; border-radius:15px;}
+
+.gallery {display:grid; grid-template-columns:repeat(auto-fit, minmax(250px,1fr)); gap:15px; padding:20px; max-width:1100px; margin:auto;}
+.gallery img {width:100%; height:220px; object-fit:cover; border-radius:15px;}
+
+.reviews {display:grid; grid-template-columns:repeat(auto-fit, minmax(250px,1fr)); gap:20px; max-width:1000px; margin:auto;}
+.review {background:#1e293b; padding:20px; border-radius:15px; font-style:italic;}
+
+.stats {display:flex; justify-content:center; gap:40px; flex-wrap:wrap; margin-top:20px;}
+.stat {font-size:24px; font-weight:bold; color:#facc15;}
+
+.phone-big {font-size:28px; font-weight:bold; color:#facc15; margin:20px 0;}
+
+footer {background:#020617; padding:20px; text-align:center;}
+
+  </style>
+</head>
+<body><header>
+  <h1>Déménagement CPLP</h1>
+  <nav>
+    <a href="#services">Services</a>
+    <a href="#gallery">Galerie</a>
+    <a href="#reviews">Avis</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header><section class="hero">
+  <h2>Un service de déménagement fiable et professionnel</h2>
+  <p>Rapidité. Sécurité. Efficacité. Une équipe sur laquelle vous pouvez compter.</p>
+  <div class="phone-big">📞 438 531 7580</div>
+  <button class="btn" onclick="window.location.href='tel:14385317580'">Appeler maintenant</button>
+</section><section id="services" class="section">
+  <h2>Nos Services</h2>
+  <div class="services">
+    <div class="card">
+      <h3>Résidentiel</h3>
+      <p>Maisons, condos, appartements. Service rapide et sécuritaire.</p>
+    </div>
+    <div class="card">
+      <h3>Commercial</h3>
+      <p>Bureaux, commerces, équipements sans interruption.</p>
+    </div>
+    <div class="card">
+      <h3>Transport</h3>
+      <p>Meubles et électroménagers partout au Québec.</p>
+    </div>
+  </div>
+</section><section class="section">
+  <h2>Nos résultats</h2>
+  <div class="stats">
+    <div class="stat">+500 déménagements</div>
+    <div class="stat">+300 clients satisfaits</div>
+    <div class="stat">100% fiabilité</div>
+  </div>
+</section><section id="gallery" class="section">
+  <h2>Nos Déménagements Réels</h2>
+  <div class="gallery">
+    <img src="https://images.unsplash.com/photo-1604147706283-d7119b5b822c?auto=format&fit=crop&w=800&q=80">
+    <img src="https://images.unsplash.com/photo-1593113598332-cd288d649433?auto=format&fit=crop&w=800&q=80">
+    <img src="https://images.unsplash.com/photo-1616627451515-cbc80e5ece35?auto=format&fit=crop&w=800&q=80">
+    <img src="https://images.unsplash.com/photo-1560185127-6ed189bf02f4?auto=format&fit=crop&w=800&q=80">
+    <img src="https://images.unsplash.com/photo-1600585152915-d208bec867a1?auto=format&fit=crop&w=800&q=80">
+  </div>
+</section><section id="reviews" class="section">
+  <h2>Avis clients</h2>
+  <div class="reviews">
+    <div class="review">"Service rapide et impeccable. Je recommande fortement." ⭐⭐⭐⭐⭐</div>
+    <div class="review">"Équipe professionnelle et très efficace." ⭐⭐⭐⭐⭐</div>
+    <div class="review">"Déménagement sans stress du début à la fin." ⭐⭐⭐⭐⭐</div>
+  </div>
+</section><section id="contact" class="section">
+  <h2>Contactez-nous directement</h2>
+  <p>Pour toute demande, appelez-nous directement :</p>
+  <div class="phone-big">📞 438 531 7580</div>
+  <button class="btn" onclick="window.location.href='tel:14385317580'">Appeler maintenant</button>
+</section><footer>
+  <p>© 2026 Déménagement CPLP</p>
+</footer></body>
+</html>
